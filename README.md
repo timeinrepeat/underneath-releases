@@ -20,11 +20,13 @@ Update checks contact GitHub for a small signed release file. Your focus history
 
 ## Browser extension • 1.6 and later
 
-The Windows installer includes UNDERNEATH Focus for Chrome and Edge. You do not need a second download.
+The Windows installer includes UNDERNEATH Focus for Brave, Chrome and Edge. You do not need a second download.
 
-- **New profile** — In UNDERNEATH go to Settings → Browser extension → Copy folder path. Open chrome://extensions or edge://extensions, enable Developer mode, choose Load unpacked and paste the folder path. Do this once per profile.
+- **New profile** — In UNDERNEATH go to Settings → Browser extension → Copy folder path. Open brave://extensions, chrome://extensions or edge://extensions, enable Developer mode, choose Load unpacked and paste the folder path. Do this once per profile.
 - **Upgrading from 1.5 or earlier** — Install the app update, then click Reload on the existing UNDERNEATH Focus extension once in each browser profile. Check Settings → Browser extension for the connected version.
-- **Future updates** — Keep the original extension folder in place. When UNDERNEATH installs a newer version, the browser will refresh the extension automatically after your session ends. If the browser is closed, open it while UNDERNEATH is running.
+- **Future updates** — Leave Developer mode enabled and keep the original extension folder in place. When UNDERNEATH installs a newer version, the browser will refresh the extension automatically after your session ends. If the browser is closed, open it while UNDERNEATH is running.
+
+**Extra Focus in 1.6.1** — Open your browser before starting. Select your allowed websites and check that the confirmation shows your browser as connected.
 
 Website blocking is optional. The extension checks tab addresses locally to enforce your rules. The desktop app receives the browser type and extension version for connection status.
 
