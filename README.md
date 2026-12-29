@@ -18,7 +18,17 @@ Starting with 1.4.0, UNDERNEATH checks GitHub Releases at startup and periodical
 
 Update checks contact GitHub for a small signed release file. Your focus history, app choices and website list are not sent. You can use the timer offline.
 
-## Extra Focus in 1.5.0
+## Browser extension • 1.6 and later
+
+The Windows installer includes UNDERNEATH Focus for Chrome and Edge. You do not need a second download.
+
+- **New profile** — In UNDERNEATH go to Settings → Browser extension → Copy folder path. Open chrome://extensions or edge://extensions, enable Developer mode, choose Load unpacked and paste the folder path. Do this once per profile.
+- **Upgrading from 1.5 or earlier** — Install the app update, then click Reload on the existing UNDERNEATH Focus extension once in each browser profile. Check Settings → Browser extension for the connected version.
+- **Future updates** — Keep the original extension folder in place. When UNDERNEATH installs a newer version, the browser will refresh the extension automatically after your session ends. If the browser is closed, open it while UNDERNEATH is running.
+
+Website blocking is optional. The extension checks tab addresses locally to enforce your rules. The desktop app receives the browser type and extension version for connection status.
+
+## Extra Focus
 
 Choose **Focus → Extra Focus**, add allowed apps and websites, then check the duration before starting. Extra Focus covers other supported desktop apps. There is no regular pause, reset or early finish. If you need immediate access, **Emergency unlock** in Focus or the tray ends the session and forfeits its reward. Windows system controls and accessibility tools remain available.
 
@@ -26,7 +36,7 @@ In every mode, closing the window during a session sends it to the tray. Quit be
 
 ### Allow only selected websites
 
-1. Open **chrome://extensions** or **edge://extensions**. If UNDERNEATH Focus was already installed, reload it and check that it shows version 1.5.0. Set it up in each profile you use.
+1. Open **chrome://extensions** or **edge://extensions**. Follow the one-time setup above for each profile you use.
 2. Keep that browser open. In Flexible, Focus or Strict choose **Allow only** on the Focus page. Extra Focus uses this rule automatically.
 3. Select **Allowed sites** and add your domains. Subdomains are included. An empty list blocks all web pages in connected profiles.
 4. Save any forms you have open before starting. Other web tabs are replaced with a focus page and reloaded when the session ends.
@@ -35,6 +45,6 @@ Website rules apply to HTTP and HTTPS tabs in profiles running the extension. Br
 
 ## Optional blocking
 
-Use **Focus → Choose apps to block** for Windows apps. For individual websites, use **Choose websites → Connect your browser** and follow the instructions for Chrome or Edge. Keep your browser out of the whole-app block list if you want other tabs to stay available.
+Use **Focus → Choose apps to block** for Windows apps. For individual websites, use **Settings → Browser extension** and follow the instructions for Chrome or Edge. Keep your browser out of the whole-app block list if you want other tabs to stay available.
 
 This repository hosts public downloads and release information only.
