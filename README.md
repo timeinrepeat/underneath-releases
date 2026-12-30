@@ -18,6 +18,15 @@ Starting with 1.4.0, UNDERNEATH checks GitHub Releases at startup and periodical
 
 Update checks contact GitHub for a small signed release file. Your focus history, app choices and website list are not sent. You can use the timer offline.
 
+## Focus together • 1.7.0
+
+1. Update both PCs. Open **Account** to choose your display name and gemstone. The account is optional and stays on this Windows profile. It has no cloud recovery.
+2. Go to **Friends → Copy my code** and share it privately. Your friend pastes it into **Add a friend** and selects **Send request**. Check the code before accepting. Keep both apps online for delivery.
+3. Use Flexible, Focus or Strict with **Block selected**. Pick your friend, choose **Focus together** and choose a duration. Your friend has five minutes to join. Keep your clocks synchronized.
+4. You each get your own timer, local block lists and rewards. Shared timers cannot pause. Leaving early affects only your reward.
+
+**Privacy** — Friends uses ntfy.sh to relay encrypted requests, profile updates, invitations and timer events. The relay sees connection metadata such as IP addresses, delivery topics, timing and message sizes. Use **Account → Go offline** to disconnect. Solo focus works without an account or internet.
+
 ## Browser extension • 1.6 and later
 
 The Windows installer includes UNDERNEATH Focus for Brave, Chrome and Edge. You do not need a second download.
