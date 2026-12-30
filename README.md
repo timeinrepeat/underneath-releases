@@ -4,7 +4,7 @@
 
 A focus timer for Windows x64. Complete sessions to discover gemstones, track your streak and build a collection. Your session history stays on your PC.
 
-[Visit the UNDERNEATH website](https://underneath-focus.considerateshrew1024.chatgpt.site)
+[Visit the UNDERNEATH website](https://underneathapp.pages.dev)
 
 ## [Download the latest release](https://github.com/timeinrepeat/underneath-releases/releases/latest)
 
