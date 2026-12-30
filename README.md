@@ -4,6 +4,8 @@
 
 A focus timer for Windows x64. Complete sessions to discover gemstones, track your streak and build a collection. Your session history stays on your PC.
 
+[Visit the UNDERNEATH website](https://underneath-focus.considerateshrew1024.chatgpt.site)
+
 ## [Download the latest release](https://github.com/timeinrepeat/underneath-releases/releases/latest)
 
 1. Open the latest release and choose the **UNDERNEATH-Setup** file ending in **.exe** under Assets. The JSON file is for the updater.
@@ -18,9 +20,13 @@ Starting with 1.4.0, UNDERNEATH checks GitHub Releases at startup and periodical
 
 Update checks contact GitHub for a small signed release file. Your focus history, app choices and website list are not sent. You can use the timer offline.
 
+## Profile pictures • 1.8.0
+
+Open **Account → Upload photo** and choose a JPG, PNG or WebP up to 10 MB. Adjust the crop, then choose **Save changes** or **Create account**. Only a small cropped copy is shared in encrypted friend messages. Select a gemstone and save to switch back. Both friends need 1.8.0 or later to see photos.
+
 ## Focus together • 1.7.0
 
-1. Update both PCs. Open **Account** to choose your display name and gemstone. The account is optional and stays on this Windows profile. It has no cloud recovery.
+1. Update both PCs. Open **Account** to choose your display name and picture. The account is optional and stays on this Windows profile. It has no cloud recovery.
 2. Go to **Friends → Copy my code** and share it privately. Your friend pastes it into **Add a friend** and selects **Send request**. Check the code before accepting. Keep both apps online for delivery.
 3. Use Flexible, Focus or Strict with **Block selected**. Pick your friend, choose **Focus together** and choose a duration. Your friend has five minutes to join. Keep your clocks synchronized.
 4. You each get your own timer, local block lists and rewards. Shared timers cannot pause. Leaving early affects only your reward.
